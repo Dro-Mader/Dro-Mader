@@ -5,7 +5,7 @@
   - Event Driven Architectures, CQRS, Event sourcing 
 - ♾️ DevOps, Agile, Scrum
   - (and for those who remember... RUP and UML)
-- 🕸️ Ruby, React, Angular, TypeScript, Node.js, JavaScript, Python
+- 🕸️ Ruby, Python, React, Angular, TypeScript, Node.js, JavaScript, PHP
   - (and for those who remember... Java, C++, Lisp, Prolog, CORBA) 
 - 〰️ Relational and NoSQL databases
 
