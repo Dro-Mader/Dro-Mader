@@ -1,14 +1,13 @@
 - 👋 Hi, I’m @Dro-Mader
 - 🧭 More than 30 years in IT
-- 🕶️ Product management - the product not the team-, software architecture, design and development
+- 🕶️ Product management, software architecture, design and development
 - 🎯 DDD and Microservices
-  - Event Driven Architectures, CQRS, Event sourcing
-    - (and for those who remember... CORBA, [DDS-DLRL](url)
+  - Event Driven Architectures, CQRS, Event-sourcing
+  - (and for those who remember... [CORBA]([url](https://www.omg.org/corba/)), [DDS-DLRL](url)
 - ♾️ DevOps, Agile, Scrum
   - (and for those who remember... RUP and UML)
 - 🕸️ Ruby, Python, React, Angular, TypeScript, Node.js, JavaScript, PHP
   - (and for those who remember... Java, C++, Lisp, Prolog)
-- ⚛ 
 - 〰️ Relational and NoSQL databases
 
 
