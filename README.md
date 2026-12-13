@@ -9,7 +9,7 @@
 - 🕸️ Ruby, Python, React, Angular, TypeScript, Node.js, JavaScript, PHP
   - (and for those who remember... Java, C++, Lisp, Prolog)
 - 〰️ Relational and NoSQL databases
-- 🧠 And more recently, based on my 1990's AI education, semantic layers platforms, ontologies and taxonomies 
+- 🧠 And more recently, based on my 1990's AI education (!), semantic layers platforms, ontologies and taxonomies 
 
 
 <!---
