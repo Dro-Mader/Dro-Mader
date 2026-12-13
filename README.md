@@ -3,7 +3,7 @@
 - 🕶️ Product management, software architecture, design and development
 - 🎯 DDD and Microservices
   - Event Driven Architectures, CQRS, Event-sourcing
-  - (and for those who remember... [CORBA]([url](https://www.omg.org/corba/)), [DDS-DLRL](url)
+  - (and for those who remember... [CORBA](https://www.omg.org/corba/), [DDS-DLRL](https://www.omg.org/spec/DDS-DLRL/1.4/PDF)
 - ♾️ DevOps, Agile, Scrum
   - (and for those who remember... RUP and UML)
 - 🕸️ Ruby, Python, React, Angular, TypeScript, Node.js, JavaScript, PHP
